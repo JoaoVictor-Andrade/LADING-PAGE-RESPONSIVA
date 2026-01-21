@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Um Pedido Muito Especial 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      overflow-y: auto; /* ✅ SCROLL LIBERADO */
+      position: relative;
+      padding: 40px 0;
+    }
+
+    /* Fundo animado */
+    .bg-item {
+      position: absolute;
+      font-size: 22px;
+      opacity: 0.6;
+      animation: floatBg 12s linear infinite;
+    }
+
+    @keyframes floatBg {
+      0% { transform: translateY(120vh); opacity: 0; }
+      20% { opacity: 0.6; }
+      100% { transform: translateY(-20vh); opacity: 0; }
+    }
+
+    .card {
+      background: #fff;
+      width: 90%;
+      max-width: 430px;
+      padding: 30px 24px;
+      border-radius: 26px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+      position: relative;
+      z-index: 5;
+
+      max-height: 85vh;            /* ✅ LIMITA ALTURA */
+      display: flex;
+      flex-direction: column;
+    }
+
+    .content {
+      overflow-y: auto;            /* ✅ SCROLL INTERNO */
+      padding-right: 6px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      margin-bottom: 20px;
+      color: #d94f70;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.9;
+      margin-bottom: 18px;
+      color: #4a2c2a;
+      text-align: center;
+    }
+
+    .main-heart {
+      font-size: 36px;
+      animation: pulse 1.5s infinite;
+      margin-bottom: 10px;
+    }
+
+    .cats {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin: 20px 0 25px;
+      font-size: 32px;
+    }
+
+    .cats span {
+      animation: catBounce 2s infinite ease-in-out;
+    }
+
+    .cats span:nth-child(2) { animation-delay: 0.3s; }
+    .cats span:nth-child(3) { animation-delay: 0.6s; }
+
+    button {
+      width: 100%;
+      background: linear-gradient(135deg, #ff4d6d, #ff758f);
+      border: none;
+      padding: 16px;
+      border-radius: 40px;
+      color: #fff;
+      font-size: 17px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 10px 25px rgba(255,77,109,0.45);
+      flex-shrink: 0; /* ✅ botão nunca some */
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 35px rgba(255,77,109,0.6);
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes catBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 38px; }
+      p { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fundo animado -->
+  <div class="bg-item" style="left:5%">💗</div>
+  <div class="bg-item" style="left:15%; animation-delay:2s">✨</div>
+  <div class="bg-item" style="left:30%; animation-delay:4s">🐱</div>
+  <div class="bg-item" style="left:45%; animation-delay:1s">💖</div>
+  <div class="bg-item" style="left:60%; animation-delay:3s">🌸</div>
+  <div class="bg-item" style="left:75%; animation-delay:5s">🐾</div>
+  <div class="bg-item" style="left:90%; animation-delay:2.5s">💕</div>
+
+  <div class="card">
+    <div class="main-heart">💗</div>
+    <h1>Oi, meu amor</h1>
+
+    <div class="content">
+      <p>
+        Cada vez que ficamos juntos e eu fui te conhecendo, você foi quebrando qualquer expectativa que eu já tive.
+        Como pode existir alguém tão linda — linda de um jeito que desarma — com a pele tão macia e um cheiro tão único,
+        que me prende e me faz perder completamente o chão?
+      </p>
+
+      <p>
+        Não existe nada em você que passe despercebido por mim. O seu jeito, o seu toque, o jeito que você olha…
+        tudo em você me atravessa.
+      </p>
+
+      <p>
+        Você me faz querer ser melhor, não por obrigação, mas porque estar ao seu lado desperta em mim uma vontade real
+        de crescer, de cuidar, de construir.
+      </p>
+
+      <p>
+        Com você, o mundo fica mais silencioso e, ao mesmo tempo, mais intenso.
+        Eu não enxergo limites quando penso em nós dois.
+      </p>
+
+      <p>
+        Brenda, eu tenho falhas, eu sei. Mas se existe algo que eu faço com verdade, é cumprir o que prometo.
+        E quando eu digo que quero te fazer a mulher mais feliz do mundo, não é frase bonita — é escolha.
+        É decisão. É todos os dias.
+      </p>
+
+      <div class="cats">
+        <span>🐱</span>
+        <span>🐱</span>
+        <span>🐱‍❤️‍🔥</span>
+      </div>
+    </div>
+
+    <button onclick="irParaProximoSite()">Clica aqui, meu amor 💕</button>
+  </div>
+
+  <script>
+    function irParaProximoSite() {
+      window.location.href = "https://wannabemyvalentine.netlify.app/";
+    }
+  </script>
+
+</body>
+</html>
